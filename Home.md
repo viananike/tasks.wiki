@@ -45,7 +45,7 @@ Here’s what makes **Tasks** a great choice for your personal or small-scale tr
 
 ## 🚦 Quick Start
 
-Spin up the app using `docker compose` in minutes. See the [Getting Started](Getting-Started) guide to launch your own instance.
+Spin up the app using `docker compose` in minutes. See the [Getting Started](Getting‐Started) guide to launch your own instance.
 
 ---
 
