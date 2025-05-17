@@ -53,10 +53,10 @@ Spin up the app using `docker compose` in minutes. See the [Getting Started](Get
 
 In this wiki, you'll find more detailed documentation to help you make the most of **Tasks**, including:
 
-- [Getting Started](Getting-Started)
+- [🚀 Getting Started](Getting‐Started)
 - [🔧 Configuration](Configuration)
-- [Admin Guide](Admin-Guide)
-- [Environment Configuration](Environment)
+- [👑 Admin Features](Admin-Features)
+- [🛣 Roadmap](Roadmap)
 
 ---
 
